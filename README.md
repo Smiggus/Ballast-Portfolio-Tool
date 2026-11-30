@@ -1,5 +1,7 @@
 # Portfolio optimization with reinforcement learning
 
+> My copy of our IE MLOps group project, kept so I can continue the work on my own. The group version lives in [IE-MBDS-Group-2/2.6-ML-Ops](https://github.com/IE-MBDS-Group-2/2.6-ML-Ops).
+
 > The firm should fund an MLOps pipeline because its pre-set, reproducible gate picks the agent, a cheaper rule or today's process, replacing one-off backtests.
 
 ## 1. Business case
